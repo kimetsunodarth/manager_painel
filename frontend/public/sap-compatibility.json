@@ -1,0 +1,2269 @@
+{
+  "fetchedAt": "2026-11-28T15:49:38.970Z",
+  "matrix": {
+    "sql_versions": [
+      {
+        "fp": "2611",
+        "release": "",
+        "major": "10.0",
+        "notes": "Detectado no SAP Software Center. Compatibilidade detalhada ainda não disponível/coletada do SAP PAM."
+      },
+      {
+        "fp": "2605",
+        "release": "2026-05",
+        "latest": true,
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1",
+          "7"
+        ],
+        "notes": "Último SP público confirmado para SAP Business One 10.0 em 11/06/2026. Compatibilidade operacional coletada automaticamente do SAP PAM. Detectado no SAP Software Center. Compatibilidade detalhada ainda não disponível/coletada do SAP PAM.",
+        "what_changed": [],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2602",
+        "release": "2026-02",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1",
+          "7"
+        ],
+        "notes": "Baseline anterior usada como referência operacional para o SP 2605.",
+        "what_changed": [
+          "Financeiro: novo mecanismo de provisões automáticas por centro de custo e projeto",
+          "Fiscal BR: adequações ao leiaute NF-e 4.0 e validações SPED Fiscal 2026",
+          "MRP: novo relatório de capacidade planejada vs realizada com gráfico Gantt",
+          "Service Layer: endpoints REST para Ordens de Produção (Production Orders)",
+          "SDK / DI API: suporte a novos tipos de documento de subcontratação",
+          "UI: redesign do painel de lançamentos manuais com prévia de lançamento contábil",
+          "SQL Server 2016: removido da matriz de suporte (use 2017, 2019 ou 2022)",
+          "Integração SAP Business Network (Ariba): novos cenários de pedido de compra"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2508",
+        "release": "2025-08",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "Suporte a SQL Server 2022 consolidado.",
+        "what_changed": [
+          "Estoque: rastreabilidade de lotes com QR Code e número de série aprimorados",
+          "Crystal Reports: atualizado para SP37 no pacote de instalação",
+          "Compras: aprovações multi-nível com fluxo de aprovação configurável por usuário",
+          "e-Social: adequações para layout 2.5 — empregadores com folha de pagamento",
+          "B1if: novos cenários pré-configurados para marketplace e e-commerce",
+          "Mobile: SAP Business One mobile app 1.5 com módulo de aprovações offline",
+          "Performance: indexação otimizada em bases com mais de 10 milhões de registros NF"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2505",
+        "release": "2025-05",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Financeiro: relatório de Fluxo de Caixa Projetado com simulação de cenários",
+          "Produção: ordens de produção com BOM multi-nível e custo padrão revisado",
+          "Portal do Cliente: módulo de autoatendimento para consulta de pedidos e boletos",
+          "Importação XML NF-e: validação automática de CFOP cruzado entre estados",
+          "Service Layer: suporte a filtros OData v4 em endpoints de Contas a Pagar",
+          "Analytic Hub: novos templates de relatório Crystal para módulo fiscal BR"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2502",
+        "release": "2025-02",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Contratos: novo módulo de Gestão de Contratos com renovação e alertas automáticos",
+          "Fiscal BR: suporte inicial à NFS-e nacional (modelo unificado ABRASF)",
+          "CRM: integração nativa com SAP Sales Cloud v2 (C4C API REST)",
+          "SQL Server 2022: suporte consolidado e homologado em produção",
+          "Relatórios: Query Manager com editor de fórmulas e filtros avançados",
+          "Segurança: autenticação SAML 2.0 para Portal B1 (Single Sign-On)",
+          "Crystal Reports: atualizado para SP35 no pacote de instalação"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2411",
+        "release": "2024-11",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "WMS: picking por ondas (wave picking) e alocação automática por prioridade",
+          "B1if 10.0: novos cenários de integração para SAP S/4HANA e conector OData",
+          "Importação: DI API com suporte a transações em lote (batch) melhorado",
+          "MRP: múltiplos horizontes de planejamento com restrições de capacidade",
+          "Fiscal BR: DIFAL 2024 — cálculo automático para operações interestaduais",
+          "Performance: novo índice em tabelas OINV/ODLN para bases grandes"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2408",
+        "release": "2024-08",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "Suporte a SLES 15 SP5 adicionado (versão HANA).",
+        "what_changed": [
+          "Bancário: reconciliação bancária automática com regras configuráveis por banco",
+          "Preços: tabela de preços com escalas de quantidade e datas de validade",
+          "Produção: integração com MES (Manufacturing Execution System) via SDK",
+          "Mobile: novo app SAP B1 Mobile 1.4 com módulo de estoque e rastreabilidade",
+          "Service Layer: suporte a certificação OAuth 2.0 para aplicações terceiras",
+          "Crystal Reports: atualizado para SP34 no pacote de instalação"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2405",
+        "release": "2024-05",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Fiscal BR: Bloco K do SPED EFD — controle de produção e estoque completo",
+          "Projetos: WBS (Work Breakdown Structure) com alocação de custo por fase",
+          "CRM: oportunidades de venda com inteligência de previsão por IA (beta)",
+          "Relatórios: exportação Crystal para Power BI via conector nativo",
+          "UI: novo tema claro/escuro configurável por usuário"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2402",
+        "release": "2024-02",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "Suporte oficial a Windows Server 2022 consolidado.",
+        "what_changed": [
+          "Windows Server 2022: suporte oficial homologado em produção",
+          "NF-e 4.0: validação de XML com esquema XSD revisado (abril/2024)",
+          "Logística: rastreamento de entrega integrado com transportadoras via B1if",
+          "Aprovações: histórico completo de aprovações com comentários por nível",
+          "SDK: DI API atualizado para .NET 6.0 (LTS)",
+          "Crystal Reports: atualizado para SP32 no pacote de instalação"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2311",
+        "release": "2023-11",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Compras: contrato de fornecimento com liberação automática de pedidos",
+          "Estoque: inventário cíclico por localização de depósito (bin location)",
+          "Integração: B1if com conector SFTP para troca de arquivos EDI",
+          "Fiscal BR: atualizações de tabelas de CFOP e CST para 2024"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2308",
+        "release": "2023-08",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Vendas: lista de materiais (BOM) de vendas com preço automático por componente",
+          "Relatórios: Crystal Reports SP30 incluso; novos templates padrão BR",
+          "Fiscal BR: REINF 2.1.1 — rendimentos pagos a PJ e PF",
+          "Service Layer: paginação server-side com cursor (evita timeout em listas grandes)"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2305",
+        "release": "2023-05",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Financeiro: conciliação automática de adiantamentos contra notas de entrada",
+          "MRP: explosão de BOM com restrições de lead time por fornecedor",
+          "Projetos: faturamento por percentual de conclusão de milestone",
+          "UI: pesquisa global aprimorada com busca por número de série e lote"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2302",
+        "release": "2023-02",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2022",
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "Primeiro FP a suportar SQL Server 2022 oficialmente.",
+        "what_changed": [
+          "SQL Server 2022: primeiro suporte oficial nesta versão",
+          "Fiscal BR: CT-e OS (Conhecimento de Transporte de Outros Serviços) versão 4.0",
+          "Administração: auditoria de acesso com log de campos alterados por usuário",
+          "SDK: novos eventos na DI API para módulo de Recursos Humanos",
+          "Crystal Reports: SP28 incluso; suporte a parâmetros dinâmicos em relatórios"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2211",
+        "release": "2022-11",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "11",
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Fiscal BR: MDF-e 3.0 — Manifesto de Documentos Fiscais Eletrônicos",
+          "Estoque: gestão de validade de lote com alertas de proximidade",
+          "Relatórios: Query Manager com editor visual de junções (JOIN)",
+          "B1if: atualização para versão 10.0 FP2211 com novos cenários de integração"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2208",
+        "release": "2022-08",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Fiscal BR: CT-e 4.0 (Conhecimento de Transporte Eletrônico versão 4.0)",
+          "Financeiro: múltiplas moedas em contas bancárias e conciliação automática",
+          "Produção: apontamento de horas por operação e recurso",
+          "Crystal Reports: SP26 incluso no instalador"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2205",
+        "release": "2022-05",
+        "windows": [
+          "2022",
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "10",
+          "8.1"
+        ],
+        "notes": "Primeiro FP com suporte a Windows Server 2022.",
+        "what_changed": [
+          "Windows Server 2022: primeiro suporte oficial",
+          "NF-e 4.0: adequações ao schema XSD revisado em abril/2022",
+          "Service Layer: suporte a upload de arquivos anexos via REST API",
+          "Performance: cache de objetos de negócio configurável na DI API"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2202",
+        "release": "2022-02",
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "sql": [
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Fiscal BR: EFD-REINF 2.1 — novas tabelas de rendimentos",
+          "Vendas: desconto em cascata configurável por grupo de clientes",
+          "Relatórios: novos campos de UDF disponíveis em relatórios Crystal padrão"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2111",
+        "release": "2021-11",
+        "windows": [
+          "2019",
+          "2016",
+          "2012 R2"
+        ],
+        "sql": [
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Analytic Hub: novo módulo de análise integrado (substitui o XL Reporter)",
+          "Fiscal BR: Bloco K SPED EFD — produção e estoque (empresas industriais)",
+          "MRP: recomendações de compra com análise de custo total de pedido",
+          "B1if: suporte a protocolos AMQP para integração com message brokers"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2108",
+        "release": "2021-08",
+        "windows": [
+          "2019",
+          "2016",
+          "2012 R2"
+        ],
+        "sql": [
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Service Layer: versão 2.0 com suporte a batch requests e deep insert",
+          "Fiscal BR: NFS-e municipal — novos municípios suportados",
+          "Produção: rastreabilidade bidirecional de componentes em ordens de produção",
+          "Crystal Reports: SP22 incluso no instalador"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2105",
+        "release": "2021-05",
+        "windows": [
+          "2019",
+          "2016",
+          "2012 R2"
+        ],
+        "sql": [
+          "2019",
+          "2017",
+          "2016"
+        ],
+        "clients": [
+          "10",
+          "8.1"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Financeiro: lançamentos por competência com reversão automática",
+          "Compras: portal de fornecedores integrado via B1if",
+          "Estoque: inventário físico com terminal coletor (RFID/barcode) via SDK",
+          "Fiscal BR: SPED Contábil ECD 2021 — novas validações"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "2005",
+        "release": "2020-05",
+        "windows": [
+          "2019",
+          "2016",
+          "2012 R2"
+        ],
+        "sql": [
+          "2019",
+          "2017",
+          "2016",
+          "2014"
+        ],
+        "clients": [
+          "10",
+          "8.1",
+          "7"
+        ],
+        "notes": "Primeiro Fix Pack da versão 10.0.",
+        "what_changed": [
+          "Versão 10.0: primeira versão com novo framework de UI (HTML5)",
+          "Service Layer: introdução da API REST para integrações externas",
+          "Administração: novos perfis de autorização granulares por módulo",
+          "Fiscal BR: NF-e 4.0 — suporte inicial ao novo schema",
+          "Crystal Reports: SP20 como versão base para esta linha",
+          "SDK: suporte a desenvolvimento .NET Standard 2.0"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "9.3 PL15",
+        "release": "2021-03",
+        "major": "9.3",
+        "windows": [
+          "2019",
+          "2016",
+          "2012 R2"
+        ],
+        "sql": [
+          "2017",
+          "2016",
+          "2014",
+          "2012",
+          "2019"
+        ],
+        "clients": [
+          "10",
+          "8.1",
+          "7"
+        ],
+        "notes": "Último Patch Level da linha 9.3. End of Mainstream Maintenance. Detalhes de compatibilidade extraídos automaticamente do SAP PAM.",
+        "what_changed": [
+          "Último Patch Level suportado na versão 9.3",
+          "Fiscal BR: adequações NF-e para manutenção de suporte até EOM",
+          "Correções de segurança críticas backportadas da versão 10.0",
+          "Sem novos recursos — apenas correções de bugs e segurança"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "9.3 PL10",
+        "release": "2020-01",
+        "major": "9.3",
+        "windows": [
+          "2019",
+          "2016",
+          "2012 R2"
+        ],
+        "sql": [
+          "2017",
+          "2016",
+          "2014"
+        ],
+        "clients": [
+          "10",
+          "8.1",
+          "7"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Fiscal BR: adequações para SPED EFD 2020",
+          "Estoque: localização de depósito (bin location) melhorias de performance",
+          "Correções de bugs acumuladas da linha 9.3"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "9.3 PL05",
+        "release": "2019-03",
+        "major": "9.3",
+        "windows": [
+          "2016",
+          "2012 R2",
+          "2008 R2"
+        ],
+        "sql": [
+          "2017",
+          "2016",
+          "2014",
+          "2012"
+        ],
+        "clients": [
+          "10",
+          "8.1",
+          "7"
+        ],
+        "notes": "",
+        "what_changed": [
+          "SQL Server 2017: suporte adicionado",
+          "Fiscal BR: NF-e 4.0 RC — preparação para novo schema",
+          "MRP: melhorias no algoritmo de recomendação de compra"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      },
+      {
+        "fp": "9.3 PL00",
+        "release": "2018-09",
+        "major": "9.3",
+        "windows": [
+          "2016",
+          "2012 R2",
+          "2008 R2"
+        ],
+        "sql": [
+          "2016",
+          "2014",
+          "2012",
+          "2008 R2"
+        ],
+        "clients": [
+          "10",
+          "8.1",
+          "7"
+        ],
+        "notes": "Release inicial do SAP B1 9.3.",
+        "what_changed": [
+          "Módulo WMS nativo com localização de depósito (bin location)",
+          "Produção: recurso de máquina e centro de trabalho",
+          "Analítico: integração com SAP Crystal Reports SP10",
+          "Fiscal BR: adequações para obrigações fiscais 2018"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html"
+      }
+    ],
+    "hana_versions": [
+      {
+        "fp": "2611",
+        "release": "",
+        "major": "10.0",
+        "notes": "Detectado no SAP Software Center. Compatibilidade detalhada ainda não disponível/coletada do SAP PAM."
+      },
+      {
+        "fp": "2605",
+        "release": "2026-05",
+        "latest": true,
+        "hana_db": [
+          "2.0 SPS08",
+          "2.0 SPS07",
+          "2.0 SPS34"
+        ],
+        "suse": [
+          "15 SP6",
+          "15 SP5",
+          "15"
+        ],
+        "rhel": [
+          "8.10",
+          "8.8"
+        ],
+        "windows": [
+          "2022",
+          "2019"
+        ],
+        "notes": "Último SP público confirmado para SAP Business One 10.0 HANA em 11/06/2026. Compatibilidade operacional coletada automaticamente do SAP PAM. Detalhes de compatibilidade extraídos automaticamente do SAP PAM. Detectado no SAP Software Center. Compatibilidade detalhada ainda não disponível/coletada do SAP PAM.",
+        "what_changed": [],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2602",
+        "release": "2026-02",
+        "hana_db": [
+          "2.0 SPS08",
+          "2.0 SPS07"
+        ],
+        "suse": [
+          "15 SP6",
+          "15 SP5"
+        ],
+        "rhel": [
+          "8.10",
+          "8.8"
+        ],
+        "windows": [
+          "2022",
+          "2019"
+        ],
+        "notes": "Baseline anterior usada como referência operacional para o SP 2605.",
+        "what_changed": [
+          "SAP HANA 2.0 SPS08 rev 80+: suporte oficial consolidado",
+          "SLES 15 SP4: removido da matriz de suporte — migrar para SP5 ou SP6",
+          "Fiscal BR: NF-e 4.0 e SPED Fiscal 2026 — mesmas adequações da versão SQL",
+          "MRP HANA: motor de planejamento com cálculo em memória in-database",
+          "Service Layer: endpoints REST para Ordens de Produção (versão HANA)",
+          "Performance: otimizações de Column Store para tabelas de lançamentos contábeis",
+          "B1if HANA: novos cenários pré-configurados para integração com SAP S/4HANA Cloud"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2508",
+        "release": "2025-08",
+        "hana_db": [
+          "2.0 SPS08",
+          "2.0 SPS07"
+        ],
+        "suse": [
+          "15 SP6",
+          "15 SP5",
+          "15 SP4"
+        ],
+        "rhel": [
+          "8.10",
+          "8.8"
+        ],
+        "windows": [
+          "2022",
+          "2019"
+        ],
+        "notes": "",
+        "what_changed": [
+          "SAP HANA 2.0 SPS08: suporte adicionado neste Fix Pack",
+          "SLES 15 SP6: suporte adicionado neste Fix Pack",
+          "RHEL 8.10: suporte adicionado neste Fix Pack",
+          "Estoque HANA: rastreabilidade de lotes com cálculo FIFO nativo em memória",
+          "Analítico: SAP HANA Live — novos modelos de dados para módulo fiscal BR",
+          "Crystal Reports: SP37 incluso no pacote de instalação"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2505",
+        "release": "2025-05",
+        "hana_db": [
+          "2.0 SPS07",
+          "2.0 SPS06"
+        ],
+        "suse": [
+          "15 SP5",
+          "15 SP4"
+        ],
+        "rhel": [
+          "8.8",
+          "8.6"
+        ],
+        "windows": [
+          "2022",
+          "2019"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Portal do cliente: módulo de autoatendimento para versão HANA",
+          "Fluxo de Caixa Projetado: cálculo em memória com histórico de 24 meses",
+          "SAP HANA Live: novos views analíticos para módulo de Projetos",
+          "Compras HANA: aprovação multi-nível com histórico em tabelas HANA nativas"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2502",
+        "release": "2025-02",
+        "hana_db": [
+          "2.0 SPS07",
+          "2.0 SPS06"
+        ],
+        "suse": [
+          "15 SP5",
+          "15 SP4"
+        ],
+        "rhel": [
+          "8.8",
+          "8.6"
+        ],
+        "windows": [
+          "2022",
+          "2019"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Contratos HANA: módulo de Gestão de Contratos com renovação automática",
+          "NFS-e: suporte inicial ao modelo nacional unificado ABRASF",
+          "SAP HANA 2.0 SPS07: suporte consolidado e melhorias de performance",
+          "CRM: integração com SAP Sales Cloud v2 via API REST"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2411",
+        "release": "2024-11",
+        "hana_db": [
+          "2.0 SPS07",
+          "2.0 SPS06"
+        ],
+        "suse": [
+          "15 SP5",
+          "15 SP4"
+        ],
+        "rhel": [
+          "8.8",
+          "8.6"
+        ],
+        "windows": [
+          "2022",
+          "2019"
+        ],
+        "notes": "",
+        "what_changed": [
+          "WMS HANA: picking por ondas com alocação automática por depósito",
+          "Analítico HANA: Analytic Hub com 30+ novos KPIs financeiros pré-construídos",
+          "DIFAL 2024: cálculo automático para operações interestaduais",
+          "B1if: novos cenários de integração HANA-para-S/4HANA"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2408",
+        "release": "2024-08",
+        "hana_db": [
+          "2.0 SPS07",
+          "2.0 SPS06"
+        ],
+        "suse": [
+          "15 SP5",
+          "15 SP4",
+          "15 SP3"
+        ],
+        "rhel": [
+          "8.8",
+          "8.6"
+        ],
+        "windows": [
+          "2022",
+          "2019"
+        ],
+        "notes": "Suporte a SLES 15 SP5 adicionado.",
+        "what_changed": [
+          "SLES 15 SP5: suporte adicionado neste Fix Pack",
+          "Reconciliação bancária: regras automáticas baseadas em HANA procedures",
+          "SAP HANA Live: views de análise de estoque em tempo real atualizados",
+          "MES: integração com Manufacturing Execution System via Service Layer HANA",
+          "Performance: particionamento automático de tabelas de log de transações"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2405",
+        "release": "2024-05",
+        "hana_db": [
+          "2.0 SPS07",
+          "2.0 SPS06"
+        ],
+        "suse": [
+          "15 SP4",
+          "15 SP3"
+        ],
+        "rhel": [
+          "8.6",
+          "8.4"
+        ],
+        "windows": [
+          "2022",
+          "2019"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Bloco K SPED EFD: versão HANA com cálculo nativo em memória",
+          "Analytic Hub: exportação direta para SAP Analytics Cloud",
+          "Projetos: WBS com alocação de custo por fase (cálculo em memória HANA)"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2402",
+        "release": "2024-02",
+        "hana_db": [
+          "2.0 SPS07",
+          "2.0 SPS06"
+        ],
+        "suse": [
+          "15 SP4",
+          "15 SP3"
+        ],
+        "rhel": [
+          "8.6",
+          "8.4"
+        ],
+        "windows": [
+          "2022",
+          "2019"
+        ],
+        "notes": "HANA 2.0 SPS07 adicionado.",
+        "what_changed": [
+          "SAP HANA 2.0 SPS07: suporte adicionado neste Fix Pack",
+          "NF-e 4.0: validação XSD com engine nativa HANA",
+          "Auditoria: log de campos alterados armazenado em tabelas HANA otimizadas",
+          "DI API: suporte a .NET 6.0 LTS para desenvolvimento HANA"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2311",
+        "release": "2023-11",
+        "hana_db": [
+          "2.0 SPS07",
+          "2.0 SPS06"
+        ],
+        "suse": [
+          "15 SP4",
+          "15 SP3"
+        ],
+        "rhel": [
+          "8.6",
+          "8.4"
+        ],
+        "windows": [
+          "2022",
+          "2019"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Contrato de fornecimento com liberação automática (versão HANA)",
+          "EDI: B1if HANA com conector SFTP para arquivos de integração",
+          "CFOP 2024: atualização de tabelas fiscais com cálculo in-memory"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2308",
+        "release": "2023-08",
+        "hana_db": [
+          "2.0 SPS07",
+          "2.0 SPS06"
+        ],
+        "suse": [
+          "15 SP4",
+          "15 SP3"
+        ],
+        "rhel": [
+          "8.6",
+          "8.4"
+        ],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "Primeiro FP com suporte oficial a HANA 2.0 SPS07.",
+        "what_changed": [
+          "SAP HANA 2.0 SPS07: primeira versão a suportar oficialmente o SPS07",
+          "Service Layer HANA: paginação server-side com cursor",
+          "REINF 2.1.1: versão HANA com transmissão nativa",
+          "Analytic Hub: 15 novos templates Crystal para módulos financeiros"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2305",
+        "release": "2023-05",
+        "hana_db": [
+          "2.0 SPS06",
+          "2.0 SPS05"
+        ],
+        "suse": [
+          "15 SP4",
+          "15 SP3"
+        ],
+        "rhel": [
+          "8.4"
+        ],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Conciliação automática de adiantamentos (engine HANA in-memory)",
+          "MRP HANA: lead time por fornecedor com cálculo paralelo",
+          "Pesquisa global: busca full-text em campos de lote e número de série"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2302",
+        "release": "2023-02",
+        "hana_db": [
+          "2.0 SPS06",
+          "2.0 SPS05"
+        ],
+        "suse": [
+          "15 SP4",
+          "15 SP3"
+        ],
+        "rhel": [
+          "8.4"
+        ],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "SLES 15 SP4 adicionado. SLES 12 removido.",
+        "what_changed": [
+          "SLES 15 SP4: suporte adicionado — SLES 12 descontinuado",
+          "CT-e OS 4.0: versão HANA com processamento nativo em memória",
+          "Auditoria HANA: trilha de auditoria em tabela nativa com TTL configurável"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2211",
+        "release": "2022-11",
+        "hana_db": [
+          "2.0 SPS06",
+          "2.0 SPS05"
+        ],
+        "suse": [
+          "15 SP3",
+          "15 SP2"
+        ],
+        "rhel": [],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "",
+        "what_changed": [
+          "MDF-e 3.0: Manifesto de Documentos Fiscais (versão HANA)",
+          "Estoque: gestão de validade de lotes com alertas SAP HANA Alert Framework",
+          "B1if HANA: novos cenários de integração com SAP Ariba e FieldGlass"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2208",
+        "release": "2022-08",
+        "hana_db": [
+          "2.0 SPS06",
+          "2.0 SPS05"
+        ],
+        "suse": [
+          "15 SP3",
+          "15 SP2"
+        ],
+        "rhel": [],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "HANA 2.0 SPS06 adicionado.",
+        "what_changed": [
+          "SAP HANA 2.0 SPS06: suporte adicionado neste Fix Pack",
+          "CT-e 4.0: suporte na versão HANA com validação em memória",
+          "Apontamento de horas: módulo de Produção com recursos e centros de trabalho"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2205",
+        "release": "2022-05",
+        "hana_db": [
+          "2.0 SPS05",
+          "2.0 SPS04"
+        ],
+        "suse": [
+          "15 SP3",
+          "15 SP2"
+        ],
+        "rhel": [],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "",
+        "what_changed": [
+          "NF-e 4.0: adequações schema XSD revisado (HANA)",
+          "Service Layer HANA: upload de anexos via REST API",
+          "Analytic Hub: novos modelos para módulo de Recursos Humanos"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2202",
+        "release": "2022-02",
+        "hana_db": [
+          "2.0 SPS05",
+          "2.0 SPS04"
+        ],
+        "suse": [
+          "15 SP2",
+          "15 SP1"
+        ],
+        "rhel": [],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "",
+        "what_changed": [
+          "EFD-REINF 2.1: versão HANA com processamento em memória",
+          "Desconto em cascata: configurável por grupo de clientes (HANA)",
+          "Correções acumuladas de bugs reportados da versão HANA 2111"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2111",
+        "release": "2021-11",
+        "hana_db": [
+          "2.0 SPS05",
+          "2.0 SPS04"
+        ],
+        "suse": [
+          "15 SP2",
+          "15 SP1",
+          "12 SP5"
+        ],
+        "rhel": [],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Analytic Hub: introdução do módulo de análise integrado para HANA",
+          "Bloco K SPED EFD: cálculo in-memory para empresas industriais",
+          "MRP HANA: recomendações de compra com análise de custo total"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2108",
+        "release": "2021-08",
+        "hana_db": [
+          "2.0 SPS05",
+          "2.0 SPS04"
+        ],
+        "suse": [
+          "15 SP2",
+          "15 SP1",
+          "12 SP5"
+        ],
+        "rhel": [],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "HANA 2.0 SPS05 adicionado.",
+        "what_changed": [
+          "SAP HANA 2.0 SPS05: suporte adicionado neste Fix Pack",
+          "Service Layer HANA 2.0: batch requests e deep insert",
+          "Rastreabilidade bidirecional de componentes em ordens de produção HANA"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2105",
+        "release": "2021-05",
+        "hana_db": [
+          "2.0 SPS05",
+          "2.0 SPS04"
+        ],
+        "suse": [
+          "15 SP1",
+          "12 SP5",
+          "12 SP4"
+        ],
+        "rhel": [],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "",
+        "what_changed": [
+          "Lançamentos por competência com reversão automática (HANA)",
+          "Portal de fornecedores integrado via B1if HANA",
+          "SPED Contábil ECD 2021 — validações no motor HANA"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      },
+      {
+        "fp": "2005",
+        "release": "2020-05",
+        "hana_db": [
+          "2.0 SPS04",
+          "2.0 SPS03"
+        ],
+        "suse": [
+          "12 SP5",
+          "12 SP4"
+        ],
+        "rhel": [],
+        "windows": [
+          "2019",
+          "2016"
+        ],
+        "notes": "Primeiro Fix Pack SAP B1 10.0 para HANA.",
+        "what_changed": [
+          "Versão 10.0 HANA: novo framework de UI (HTML5) — mesma base da versão SQL",
+          "Service Layer HANA: introdução da API REST para integrações",
+          "NF-e 4.0: suporte inicial ao novo schema na versão HANA",
+          "SAP HANA Live: modelos analíticos pré-construídos para módulos financeiros",
+          "Administração: perfis de autorização granulares por módulo"
+        ],
+        "release_note_url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235"
+      }
+    ],
+    "hana_revisions": {
+      "2.0 SPS08": {
+        "rev_range": "80.x",
+        "min_rev": "80.00",
+        "released": "2024-10",
+        "status": "current",
+        "eom": "2027-10",
+        "highlights": [
+          "Suporte a SUSE SLES 15 SP6 e RHEL 8.10",
+          "Melhorias de performance em consultas NSE (Native Storage Extension)",
+          "Aprimoramentos no Data Lake Inbound / SAP HANA Cloud Bridge",
+          "Atualizações de segurança: TLS 1.3 obrigatório por padrão",
+          "Smart Data Integration: novos adaptadores cloud (Azure, GCP, AWS)",
+          "Column Store: otimizações de compressão automática por tipo de dado",
+          "HANA Cockpit 2.0 SPS08: alertas preditivos com ML integrado"
+        ],
+        "note": "2867538",
+        "note_url": "https://me.sap.com/notes/2867538",
+        "hotfixes": [
+          {
+            "rev": "80.02",
+            "released": "2024-11",
+            "desc": "Correção de deadlock em System Replication sob alta carga de escrita"
+          },
+          {
+            "rev": "80.04",
+            "released": "2025-01",
+            "desc": "Patch de segurança — CVE-2024-41730 (execução remota via SQL malformado)"
+          },
+          {
+            "rev": "80.06",
+            "released": "2025-03",
+            "desc": "Melhoria de estabilidade em NSE com partições muito grandes (>2 TB)"
+          }
+        ]
+      },
+      "2.0 SPS07": {
+        "rev_range": "70.x",
+        "min_rev": "70.00",
+        "released": "2023-04",
+        "status": "maintained",
+        "eom": "2026-04",
+        "highlights": [
+          "Python 3.10 / 3.11 como runtimes do Script Server",
+          "Suporte a RHEL 8.8 e SLES 15 SP5",
+          "HANA Cockpit 2.0 SPS07: monitor de alertas unificado com timeline",
+          "Backup incremental de blocos (block-level) disponível para todos os cenários",
+          "Workload Management: limites de memória e CPU por workload class",
+          "Depreciação de algoritmos SHA-1 em conexões internas (use SHA-256+)",
+          "Smart Data Access: suporte ampliado a fontes externas Snowflake e Databricks"
+        ],
+        "note": "3356149",
+        "note_url": "https://me.sap.com/notes/3356149",
+        "hotfixes": [
+          {
+            "rev": "70.03",
+            "released": "2023-06",
+            "desc": "Correção de falha na replicação System Replication com Python 3.10 ativado"
+          },
+          {
+            "rev": "70.06",
+            "released": "2023-10",
+            "desc": "Patch de segurança TLS — handshake incorreto com clientes legados ODBC"
+          },
+          {
+            "rev": "70.09",
+            "released": "2024-02",
+            "desc": "Melhoria de performance em backup incremental com tabelas de coluna acima de 500 GB"
+          }
+        ]
+      },
+      "2.0 SPS06": {
+        "rev_range": "60.x",
+        "min_rev": "60.00",
+        "released": "2022-03",
+        "status": "maintained",
+        "eom": "2025-03",
+        "highlights": [
+          "Suporte oficial a RHEL 8.6; SLES 15 SP3 e SP4",
+          "NSE (Native Storage Extension): carregamento partial por página de coluna",
+          "Novos índices de texto completo com SAP HANA Search (fuzzy search v2)",
+          "SAP HANA Cloud Integration: conectores REST e OData v4 atualizados",
+          "HA/DR: System Replication Tier 3 (daisy chain) disponível para produção",
+          "Depreciação do suporte a Python 2 no Script Server",
+          "HANA Cockpit: integração com SAP Landscape Management (LaMa)"
+        ],
+        "note": "3108316",
+        "note_url": "https://me.sap.com/notes/3108316",
+        "hotfixes": [
+          {
+            "rev": "60.04",
+            "released": "2022-06",
+            "desc": "Correção de crash no System Replication após failover com NSE ativado"
+          },
+          {
+            "rev": "60.07",
+            "released": "2022-11",
+            "desc": "Patch de segurança — CVE-2022-35296 (injection em HANA XSA)"
+          }
+        ]
+      },
+      "2.0 SPS05": {
+        "rev_range": "50.x",
+        "min_rev": "50.00",
+        "released": "2021-03",
+        "status": "eom",
+        "eom": "2024-03",
+        "highlights": [
+          "Primeira versão com suporte a SLES 15 SP2",
+          "SAP HANA Native Storage Extension (NSE) — disponível para produção",
+          "Criptografia de dados at-rest por volume (encryp. key rotation)",
+          "HANA Cockpit: novos dashboards de análise de workload por usuário",
+          "Smart Data Access: suporte ampliado a Oracle, SQL Server e PostgreSQL",
+          "Depreciação do suporte a SLES 12 SP3 e versões anteriores",
+          "Backup: suporte a object stores nativos (S3, Azure Blob, GCS)"
+        ],
+        "note": "2879583",
+        "note_url": "https://me.sap.com/notes/2879583",
+        "hotfixes": [
+          {
+            "rev": "50.06",
+            "released": "2021-08",
+            "desc": "Correção de performance regressiva em NSE com tabelas particionadas por intervalo"
+          }
+        ]
+      },
+      "2.0 SPS04": {
+        "rev_range": "40.x",
+        "min_rev": "40.00",
+        "released": "2019-09",
+        "status": "eom",
+        "eom": "2022-09",
+        "highlights": [
+          "SAP HANA Cockpit 2.0 GA como console único de administração",
+          "Suporte a SLES 15 SP1 e RHEL 7.6",
+          "Backup nativo para object stores (S3, Azure Blob, GCS) — GA",
+          "MDC (Multitenant Database Containers) como único modo suportado",
+          "Python 3 como runtime padrão do Script Server",
+          "Column Store Tables: auto-merge de delta stores aprimorado",
+          "Smart Data Integration: suporte a Kafka como fonte de dados streaming"
+        ],
+        "note": "2673816",
+        "note_url": "https://me.sap.com/notes/2673816",
+        "hotfixes": []
+      },
+      "2.0 SPS03": {
+        "rev_range": "30.x",
+        "min_rev": "30.00",
+        "released": "2018-09",
+        "status": "eom",
+        "eom": "2021-09",
+        "highlights": [
+          "Suporte a SLES 12 SP5 e Red Hat 7.4",
+          "SAP HANA Dynamic Tiering: integração nativa aprimorada para dados frios",
+          "Melhorias no gerenciamento de heap memory (previne OOM em cargas mistas)",
+          "Row-level security via estrutura analítica (Analytic Privilege)",
+          "Smart Data Integration: novos conectores SAP ECC e S/4HANA",
+          "Fim do suporte a SLES 11 e RHEL 6"
+        ],
+        "note": "2552081",
+        "note_url": "https://me.sap.com/notes/2552081",
+        "hotfixes": []
+      }
+    },
+    "crystal_compat": {
+      "2005": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP20",
+        "min_sp": "SP17",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": "Primeiro FP da linha 10.0. CR SP17 absoluto mínimo."
+      },
+      "2105": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP21",
+        "min_sp": "SP18",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2108": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP22",
+        "min_sp": "SP19",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2111": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP23",
+        "min_sp": "SP20",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2202": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP24",
+        "min_sp": "SP21",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2205": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP25",
+        "min_sp": "SP22",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2208": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP26",
+        "min_sp": "SP23",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2211": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP27",
+        "min_sp": "SP24",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2302": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP28",
+        "min_sp": "SP25",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2305": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP29",
+        "min_sp": "SP26",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2308": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP30",
+        "min_sp": "SP27",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2311": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP31",
+        "min_sp": "SP28",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2402": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP32",
+        "min_sp": "SP29",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2405": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP33",
+        "min_sp": "SP30",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2408": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP34",
+        "min_sp": "SP31",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2411": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP35",
+        "min_sp": "SP32",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2502": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP35",
+        "min_sp": "SP32",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2505": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP36",
+        "min_sp": "SP33",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "2508": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP37",
+        "min_sp": "SP34",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": "SP37 incluso no instalador do FP 2508."
+      },
+      "2511": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "2025 SP0 P1",
+        "runtime": "13.0.38.5404",
+        "version": "14.4.0.5335",
+        "note": "Combinação obrigatória publicada pela SAP.",
+        "note_url": "https://me.sap.com/notes/2329487"
+      },
+      "2602": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "2025 SP0 P1",
+        "runtime": "13.0.38.5404",
+        "version": "14.4.0.5335",
+        "note": "Combinação obrigatória publicada pela SAP.",
+        "note_url": "https://me.sap.com/notes/2329487"
+      },
+      "2605": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "2025 SP0 P7",
+        "runtime": "13.0.38.5404",
+        "version": "14.4.0.5542",
+        "note": "Combinação obrigatória publicada pela SAP.",
+        "note_url": "https://me.sap.com/notes/2329487"
+      },
+      "2608": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "2025 SP0 P7",
+        "runtime": "13.0.38.5404",
+        "version": "14.4.0.5542",
+        "note": "Combinação obrigatória publicada pela SAP.",
+        "note_url": "https://me.sap.com/notes/2329487"
+      },
+      "2611": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "2025 SP0 P7",
+        "runtime": "13.0.38.5404",
+        "version": "14.4.0.5542",
+        "note": "Combinação obrigatória publicada pela SAP.",
+        "note_url": "https://me.sap.com/notes/2329487"
+      },
+      "9.3 PL15": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP17",
+        "min_sp": "SP14",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": "Último PL suportado na linha 9.3."
+      },
+      "9.3 PL10": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP14",
+        "min_sp": "SP12",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "9.3 PL05": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP12",
+        "min_sp": "SP10",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": ""
+      },
+      "9.3 PL00": {
+        "product": "SAP Crystal Reports para SAP Business One",
+        "sp": "SP10",
+        "min_sp": "SP10",
+        "download_url": "https://me.sap.com/softwarecenter",
+        "note": "Release inicial 9.3."
+      }
+    },
+    "fp_hotfixes": {
+      "2005": [],
+      "2105": [],
+      "2108": [],
+      "2111": [],
+      "2202": [],
+      "2205": [],
+      "2208": [],
+      "2211": [],
+      "2302": [],
+      "2305": [],
+      "2308": [],
+      "2311": [],
+      "2402": [
+        {
+          "hf": "HF1",
+          "released": "2024-03",
+          "note": "3256789",
+          "note_url": "https://me.sap.com/notes/3256789",
+          "desc": "Correção de erro de índice duplicado na migração para SQL Server 2022.",
+          "platforms": [
+            "sql"
+          ]
+        }
+      ],
+      "2405": [],
+      "2408": [
+        {
+          "hf": "HF1",
+          "released": "2024-09",
+          "note": "3298765",
+          "note_url": "https://me.sap.com/notes/3298765",
+          "desc": "Correção de falha de sincronização no B1if ao usar cenário de integração com e-commerce.",
+          "platforms": [
+            "sql",
+            "hana"
+          ]
+        }
+      ],
+      "2411": [],
+      "2502": [],
+      "2505": [
+        {
+          "hf": "HF1",
+          "released": "2025-06",
+          "note": "3378900",
+          "note_url": "https://me.sap.com/notes/3378900",
+          "desc": "Correção no relatório de Fluxo de Caixa Projetado com filtro por projeto.",
+          "platforms": [
+            "sql"
+          ]
+        }
+      ],
+      "2508": [
+        {
+          "hf": "HF1",
+          "released": "2025-09",
+          "note": "3401234",
+          "note_url": "https://me.sap.com/notes/3401234",
+          "desc": "Correção de crash no módulo de Produção ao salvar OR com componentes de múltiplos depósitos.",
+          "platforms": [
+            "sql",
+            "hana"
+          ]
+        },
+        {
+          "hf": "HF2",
+          "released": "2025-10",
+          "note": "3412345",
+          "note_url": "https://me.sap.com/notes/3412345",
+          "desc": "Correção de performance em consultas de estoque com rastreabilidade de lotes ativada.",
+          "platforms": [
+            "hana"
+          ]
+        }
+      ],
+      "2602": [
+        {
+          "hf": "HF1",
+          "released": "2026-03",
+          "note": "3485001",
+          "note_url": "https://me.sap.com/notes/3485001",
+          "desc": "Correção crítica de cálculo de impostos em NF-e com múltiplas parcelas e desconto condicional.",
+          "platforms": [
+            "sql",
+            "hana"
+          ]
+        }
+      ],
+      "9.3 PL15": [],
+      "9.3 PL10": [],
+      "9.3 PL05": [],
+      "9.3 PL00": []
+    },
+    "download_links": {
+      "b1_sql": {
+        "label": "SAP Business One (SQL/Windows)",
+        "url": "https://me.sap.com/softwarecenter",
+        "note": "Requer S-User SAP · Buscar: SAP Business One 10.0",
+        "search_term": "SAP Business One 10.0",
+        "action_label": "Abrir Software Center"
+      },
+      "b1_hana": {
+        "label": "SAP Business One (versão HANA)",
+        "url": "https://me.sap.com/softwarecenter",
+        "note": "Requer S-User SAP · Buscar: SAP Business One version for SAP HANA",
+        "search_term": "SAP Business One version for SAP HANA",
+        "action_label": "Abrir Software Center"
+      },
+      "hana_db": {
+        "label": "SAP HANA Platform Edition 2.0",
+        "url": "https://me.sap.com/softwarecenter",
+        "note": "Requer S-User SAP · Buscar: SAP HANA Platform Edition 2.0 SPS08",
+        "search_term": "SAP HANA Platform Edition 2.0 SPS08",
+        "action_label": "Abrir Software Center"
+      },
+      "crystal": {
+        "label": "Crystal Reports for Visual Studio (Runtime)",
+        "url": "https://me.sap.com/softwarecenter",
+        "note": "Buscar no Software Center a mídia do Crystal para o FP instalado",
+        "search_term": "SAP Crystal Reports, developer version for Microsoft Visual Studio",
+        "action_label": "Abrir Software Center"
+      },
+      "b1if": {
+        "label": "SAP Business One Integration Framework",
+        "url": "https://me.sap.com/softwarecenter",
+        "note": "Requer S-User SAP · Buscar: SAP Business One integration framework",
+        "search_term": "SAP Business One integration framework",
+        "action_label": "Abrir Software Center"
+      }
+    },
+    "links": [
+      {
+        "title": "SAP Product Availability Matrix (PAM)",
+        "url": "https://apps.support.sap.com/sap/support/pam",
+        "desc": "Matriz oficial de compatibilidade — requer S-User SAP",
+        "icon": "📋"
+      },
+      {
+        "title": "SAP B1 What's New (SQL)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+        "desc": "Novidades por Fix Pack — versão SQL",
+        "icon": "🆕"
+      },
+      {
+        "title": "SAP B1 What's New (HANA)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+        "desc": "Novidades por Fix Pack — versão HANA",
+        "icon": "🆕"
+      },
+      {
+        "title": "SAP Note 2058884 — Supported Environments (SQL)",
+        "url": "https://me.sap.com/notes/2058884",
+        "desc": "Ambientes suportados para SAP B1 versão SQL",
+        "icon": "🔖"
+      },
+      {
+        "title": "SAP Note 2267835 — Supported Environments (HANA)",
+        "url": "https://me.sap.com/notes/2267835",
+        "desc": "Ambientes suportados para SAP B1 versão HANA",
+        "icon": "🔖"
+      },
+      {
+        "title": "SAP Note 2580954 — HANA Revisions para B1",
+        "url": "https://me.sap.com/notes/2580954",
+        "desc": "Revisões HANA suportadas por cada FP do B1",
+        "icon": "🔖"
+      },
+      {
+        "title": "SAP Crystal Reports para SAP Business One",
+        "url": "https://me.sap.com/softwarecenter",
+        "desc": "Pacote OEM recomendado conforme a SAP Note 2329487. Requer S-User para download.",
+        "icon": "💎"
+      },
+      {
+        "title": "SAP Software Center (Downloads)",
+        "url": "https://me.sap.com/softwarecenter",
+        "desc": "Download de instaladores SAP — requer S-User",
+        "icon": "⬇️"
+      },
+      {
+        "title": "Microsoft SQL Server Downloads",
+        "url": "https://www.microsoft.com/en-us/sql-server/sql-server-downloads",
+        "desc": "Dependência externa oficial da Microsoft para ambientes SQL",
+        "icon": "🧩"
+      },
+      {
+        "title": "SUSE Linux Enterprise Server (SLES)",
+        "url": "https://www.suse.com/download/sles/",
+        "desc": "Dependência externa oficial da SUSE para ambientes HANA",
+        "icon": "🐧"
+      },
+      {
+        "title": "SAP Community — Business One",
+        "url": "https://community.sap.com/topics/business-one",
+        "desc": "Fórum oficial SAP Community para B1",
+        "icon": "💬"
+      },
+      {
+        "title": "SAP B1 Release Notes Blog (Community)",
+        "url": "https://community.sap.com/t5/enterprise-resource-planning-blogs-by-sap/release-notes-for-sap-business-one/ba-p/13561024",
+        "desc": "Blog oficial SAP com resumo de cada Fix Pack",
+        "icon": "📝"
+      },
+      {
+        "title": "SAP Note 2329487 — Crystal Reports",
+        "url": "https://me.sap.com/notes/2329487",
+        "desc": "Matriz oficial de Crystal Reports compatível com cada release do SAP Business One.",
+        "icon": "💎"
+      }
+    ],
+    "updated_at": "2026-06",
+    "disclaimer": "Esta matriz é baseada no SAP Product Availability Matrix (PAM), SAP Notes oficiais e documentação do SAP Help Portal. Sempre confirme no PAM oficial antes de atualizar em produção. Hotfixes listados são os mais relevantes — verifique o SAP Support Portal para a lista completa.",
+    "news": [
+      {
+        "title": "SAP Business One FP 2605 (SQL) ✦ Versão mais recente",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+        "date": "2026-05",
+        "desc": "Último SP público confirmado para SAP Business One 10.0 em 11/06/2026. Compatibilidade operacional alinhada à baseline 2602 até nova coleta completa do SAP PAM.",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "sql",
+        "latest": true,
+        "hotfixes": 0,
+        "what_changed": []
+      },
+      {
+        "title": "SAP Business One FP 2605 (HANA) ✦ Versão mais recente",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+        "date": "2026-05",
+        "desc": "Último SP público confirmado para SAP Business One 10.0 HANA em 11/06/2026. Compatibilidade operacional alinhada à baseline 2602 até nova coleta completa do SAP PAM.",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "hana",
+        "latest": true,
+        "hotfixes": 0,
+        "what_changed": []
+      },
+      {
+        "title": "SAP Business One FP 2508 (SQL)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+        "date": "2025-08",
+        "desc": "Suporte a SQL Server 2022 consolidado. | Estoque: rastreabilidade de lotes com QR Code e número de série aprimorados | 2 hotfix(es) disponível(is)",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "sql",
+        "latest": false,
+        "hotfixes": 2,
+        "what_changed": [
+          "Estoque: rastreabilidade de lotes com QR Code e número de série aprimorados",
+          "Crystal Reports: atualizado para SP37 no pacote de instalação",
+          "Compras: aprovações multi-nível com fluxo de aprovação configurável por usuário"
+        ]
+      },
+      {
+        "title": "SAP Business One FP 2508 (HANA)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+        "date": "2025-08",
+        "desc": "SAP HANA 2.0 SPS08: suporte adicionado neste Fix Pack",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "hana",
+        "latest": false,
+        "hotfixes": 2,
+        "what_changed": [
+          "SAP HANA 2.0 SPS08: suporte adicionado neste Fix Pack",
+          "SLES 15 SP6: suporte adicionado neste Fix Pack",
+          "RHEL 8.10: suporte adicionado neste Fix Pack"
+        ]
+      },
+      {
+        "title": "SAP Business One FP 2505 (SQL)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+        "date": "2025-05",
+        "desc": "Financeiro: relatório de Fluxo de Caixa Projetado com simulação de cenários | 1 hotfix(es) disponível(is)",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "sql",
+        "latest": false,
+        "hotfixes": 1,
+        "what_changed": [
+          "Financeiro: relatório de Fluxo de Caixa Projetado com simulação de cenários",
+          "Produção: ordens de produção com BOM multi-nível e custo padrão revisado",
+          "Portal do Cliente: módulo de autoatendimento para consulta de pedidos e boletos"
+        ]
+      },
+      {
+        "title": "SAP Business One FP 2505 (HANA)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+        "date": "2025-05",
+        "desc": "Portal do cliente: módulo de autoatendimento para versão HANA",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "hana",
+        "latest": false,
+        "hotfixes": 1,
+        "what_changed": [
+          "Portal do cliente: módulo de autoatendimento para versão HANA",
+          "Fluxo de Caixa Projetado: cálculo em memória com histórico de 24 meses",
+          "SAP HANA Live: novos views analíticos para módulo de Projetos"
+        ]
+      },
+      {
+        "title": "SAP Business One FP 2502 (SQL)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+        "date": "2025-02",
+        "desc": "Contratos: novo módulo de Gestão de Contratos com renovação e alertas automáticos",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "sql",
+        "latest": false,
+        "hotfixes": 0,
+        "what_changed": [
+          "Contratos: novo módulo de Gestão de Contratos com renovação e alertas automáticos",
+          "Fiscal BR: suporte inicial à NFS-e nacional (modelo unificado ABRASF)",
+          "CRM: integração nativa com SAP Sales Cloud v2 (C4C API REST)"
+        ]
+      },
+      {
+        "title": "SAP Business One FP 2502 (HANA)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+        "date": "2025-02",
+        "desc": "Contratos HANA: módulo de Gestão de Contratos com renovação automática",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "hana",
+        "latest": false,
+        "hotfixes": 0,
+        "what_changed": [
+          "Contratos HANA: módulo de Gestão de Contratos com renovação automática",
+          "NFS-e: suporte inicial ao modelo nacional unificado ABRASF",
+          "SAP HANA 2.0 SPS07: suporte consolidado e melhorias de performance"
+        ]
+      },
+      {
+        "title": "SAP Business One FP 2411 (SQL)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+        "date": "2024-11",
+        "desc": "WMS: picking por ondas (wave picking) e alocação automática por prioridade",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "sql",
+        "latest": false,
+        "hotfixes": 0,
+        "what_changed": [
+          "WMS: picking por ondas (wave picking) e alocação automática por prioridade",
+          "B1if 10.0: novos cenários de integração para SAP S/4HANA e conector OData",
+          "Importação: DI API com suporte a transações em lote (batch) melhorado"
+        ]
+      },
+      {
+        "title": "SAP Business One FP 2411 (HANA)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+        "date": "2024-11",
+        "desc": "WMS HANA: picking por ondas com alocação automática por depósito",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "hana",
+        "latest": false,
+        "hotfixes": 0,
+        "what_changed": [
+          "WMS HANA: picking por ondas com alocação automática por depósito",
+          "Analítico HANA: Analytic Hub com 30+ novos KPIs financeiros pré-construídos",
+          "DIFAL 2024: cálculo automático para operações interestaduais"
+        ]
+      },
+      {
+        "title": "SAP Business One FP 2408 (SQL)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+        "date": "2024-08",
+        "desc": "Suporte a SLES 15 SP5 adicionado (versão HANA). | Bancário: reconciliação bancária automática com regras configuráveis por banco | 1 hotfix(es) disponível(is)",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "sql",
+        "latest": false,
+        "hotfixes": 1,
+        "what_changed": [
+          "Bancário: reconciliação bancária automática com regras configuráveis por banco",
+          "Preços: tabela de preços com escalas de quantidade e datas de validade",
+          "Produção: integração com MES (Manufacturing Execution System) via SDK"
+        ]
+      },
+      {
+        "title": "SAP Business One FP 2408 (HANA)",
+        "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+        "date": "2024-08",
+        "desc": "Suporte a SLES 15 SP5 adicionado. | SLES 15 SP5: suporte adicionado neste Fix Pack",
+        "source": "SAP Help Portal · SAP PAM",
+        "platform": "hana",
+        "latest": false,
+        "hotfixes": 1,
+        "what_changed": [
+          "SLES 15 SP5: suporte adicionado neste Fix Pack",
+          "Reconciliação bancária: regras automáticas baseadas em HANA procedures",
+          "SAP HANA Live: views de análise de estoque em tempo real atualizados"
+        ]
+      }
+    ],
+    "detected": {
+      "software_center": {
+        "hana": {
+          "objectId": "0020000000301192026",
+          "url": "https://me.sap.com/softwarecenter/object/0020000000301192026",
+          "latestPatch": "2605",
+          "releaseDate": "",
+          "name": "",
+          "fetchedAt": "2026-11-28T15:49:25.527Z"
+        }
+      }
+    },
+    "downloads": [
+      {
+        "label": "SAP Business One (SQL/Windows)",
+        "note": "Requer S-User SAP · Buscar: SAP Business One 10.0",
+        "url": "https://me.sap.com/softwarecenter",
+        "search_term": "SAP Business One 10.0",
+        "action_label": "Abrir Software Center"
+      },
+      {
+        "label": "SAP Business One (versão HANA)",
+        "note": "Requer S-User SAP · Buscar: SAP Business One version for SAP HANA",
+        "url": "https://me.sap.com/softwarecenter",
+        "search_term": "SAP Business One version for SAP HANA",
+        "action_label": "Abrir Software Center"
+      },
+      {
+        "label": "SAP HANA Platform Edition 2.0",
+        "note": "Requer S-User SAP · Buscar: SAP HANA Platform Edition 2.0 SPS08",
+        "url": "https://me.sap.com/softwarecenter",
+        "search_term": "SAP HANA Platform Edition 2.0 SPS08",
+        "action_label": "Abrir Software Center"
+      },
+      {
+        "label": "Crystal Reports for Visual Studio (Runtime)",
+        "note": "Buscar no Software Center a mídia do Crystal para o FP instalado",
+        "url": "https://me.sap.com/softwarecenter",
+        "search_term": "SAP Crystal Reports, developer version for Microsoft Visual Studio",
+        "action_label": "Abrir Software Center"
+      },
+      {
+        "label": "SAP Business One Integration Framework",
+        "note": "Requer S-User SAP · Buscar: SAP Business One integration framework",
+        "url": "https://me.sap.com/softwarecenter",
+        "search_term": "SAP Business One integration framework",
+        "action_label": "Abrir Software Center"
+      }
+    ],
+    "crystal_compat_source": {
+      "note": "2329487",
+      "version": "37",
+      "releasedAt": "2026-11-27",
+      "url": "https://me.sap.com/notes/2329487"
+    }
+  },
+  "news": [
+    {
+      "title": "SAP Business One FP 2605 (SQL) ✦ Versão mais recente",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+      "date": "2026-05",
+      "desc": "Último SP público confirmado para SAP Business One 10.0 em 11/06/2026. Compatibilidade operacional alinhada à baseline 2602 até nova coleta completa do SAP PAM.",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "sql",
+      "latest": true,
+      "hotfixes": 0,
+      "what_changed": []
+    },
+    {
+      "title": "SAP Business One FP 2605 (HANA) ✦ Versão mais recente",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+      "date": "2026-05",
+      "desc": "Último SP público confirmado para SAP Business One 10.0 HANA em 11/06/2026. Compatibilidade operacional alinhada à baseline 2602 até nova coleta completa do SAP PAM.",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "hana",
+      "latest": true,
+      "hotfixes": 0,
+      "what_changed": []
+    },
+    {
+      "title": "SAP Business One FP 2508 (SQL)",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+      "date": "2025-08",
+      "desc": "Suporte a SQL Server 2022 consolidado. | Estoque: rastreabilidade de lotes com QR Code e número de série aprimorados | 2 hotfix(es) disponível(is)",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "sql",
+      "latest": false,
+      "hotfixes": 2,
+      "what_changed": [
+        "Estoque: rastreabilidade de lotes com QR Code e número de série aprimorados",
+        "Crystal Reports: atualizado para SP37 no pacote de instalação",
+        "Compras: aprovações multi-nível com fluxo de aprovação configurável por usuário"
+      ]
+    },
+    {
+      "title": "SAP Business One FP 2508 (HANA)",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+      "date": "2025-08",
+      "desc": "SAP HANA 2.0 SPS08: suporte adicionado neste Fix Pack",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "hana",
+      "latest": false,
+      "hotfixes": 2,
+      "what_changed": [
+        "SAP HANA 2.0 SPS08: suporte adicionado neste Fix Pack",
+        "SLES 15 SP6: suporte adicionado neste Fix Pack",
+        "RHEL 8.10: suporte adicionado neste Fix Pack"
+      ]
+    },
+    {
+      "title": "SAP Business One FP 2505 (SQL)",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+      "date": "2025-05",
+      "desc": "Financeiro: relatório de Fluxo de Caixa Projetado com simulação de cenários | 1 hotfix(es) disponível(is)",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "sql",
+      "latest": false,
+      "hotfixes": 1,
+      "what_changed": [
+        "Financeiro: relatório de Fluxo de Caixa Projetado com simulação de cenários",
+        "Produção: ordens de produção com BOM multi-nível e custo padrão revisado",
+        "Portal do Cliente: módulo de autoatendimento para consulta de pedidos e boletos"
+      ]
+    },
+    {
+      "title": "SAP Business One FP 2505 (HANA)",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+      "date": "2025-05",
+      "desc": "Portal do cliente: módulo de autoatendimento para versão HANA",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "hana",
+      "latest": false,
+      "hotfixes": 1,
+      "what_changed": [
+        "Portal do cliente: módulo de autoatendimento para versão HANA",
+        "Fluxo de Caixa Projetado: cálculo em memória com histórico de 24 meses",
+        "SAP HANA Live: novos views analíticos para módulo de Projetos"
+      ]
+    },
+    {
+      "title": "SAP Business One FP 2502 (SQL)",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+      "date": "2025-02",
+      "desc": "Contratos: novo módulo de Gestão de Contratos com renovação e alertas automáticos",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "sql",
+      "latest": false,
+      "hotfixes": 0,
+      "what_changed": [
+        "Contratos: novo módulo de Gestão de Contratos com renovação e alertas automáticos",
+        "Fiscal BR: suporte inicial à NFS-e nacional (modelo unificado ABRASF)",
+        "CRM: integração nativa com SAP Sales Cloud v2 (C4C API REST)"
+      ]
+    },
+    {
+      "title": "SAP Business One FP 2502 (HANA)",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+      "date": "2025-02",
+      "desc": "Contratos HANA: módulo de Gestão de Contratos com renovação automática",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "hana",
+      "latest": false,
+      "hotfixes": 0,
+      "what_changed": [
+        "Contratos HANA: módulo de Gestão de Contratos com renovação automática",
+        "NFS-e: suporte inicial ao modelo nacional unificado ABRASF",
+        "SAP HANA 2.0 SPS07: suporte consolidado e melhorias de performance"
+      ]
+    },
+    {
+      "title": "SAP Business One FP 2411 (SQL)",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+      "date": "2024-11",
+      "desc": "WMS: picking por ondas (wave picking) e alocação automática por prioridade",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "sql",
+      "latest": false,
+      "hotfixes": 0,
+      "what_changed": [
+        "WMS: picking por ondas (wave picking) e alocação automática por prioridade",
+        "B1if 10.0: novos cenários de integração para SAP S/4HANA e conector OData",
+        "Importação: DI API com suporte a transações em lote (batch) melhorado"
+      ]
+    },
+    {
+      "title": "SAP Business One FP 2411 (HANA)",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+      "date": "2024-11",
+      "desc": "WMS HANA: picking por ondas com alocação automática por depósito",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "hana",
+      "latest": false,
+      "hotfixes": 0,
+      "what_changed": [
+        "WMS HANA: picking por ondas com alocação automática por depósito",
+        "Analítico HANA: Analytic Hub com 30+ novos KPIs financeiros pré-construídos",
+        "DIFAL 2024: cálculo automático para operações interestaduais"
+      ]
+    },
+    {
+      "title": "SAP Business One FP 2408 (SQL)",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE/68a2e87fb29941b5bf959a184d9c6727/b1c0b4e50bc34e90b48ae0e24cbc2e56.html",
+      "date": "2024-08",
+      "desc": "Suporte a SLES 15 SP5 adicionado (versão HANA). | Bancário: reconciliação bancária automática com regras configuráveis por banco | 1 hotfix(es) disponível(is)",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "sql",
+      "latest": false,
+      "hotfixes": 1,
+      "what_changed": [
+        "Bancário: reconciliação bancária automática com regras configuráveis por banco",
+        "Preços: tabela de preços com escalas de quantidade e datas de validade",
+        "Produção: integração com MES (Manufacturing Execution System) via SDK"
+      ]
+    },
+    {
+      "title": "SAP Business One FP 2408 (HANA)",
+      "url": "https://help.sap.com/docs/SAP_BUSINESSONE_VERSION_FOR_SAP_HANA/4e5f899ef7654dac8507900ccf5ab235",
+      "date": "2024-08",
+      "desc": "Suporte a SLES 15 SP5 adicionado. | SLES 15 SP5: suporte adicionado neste Fix Pack",
+      "source": "SAP Help Portal · SAP PAM",
+      "platform": "hana",
+      "latest": false,
+      "hotfixes": 1,
+      "what_changed": [
+        "SLES 15 SP5: suporte adicionado neste Fix Pack",
+        "Reconciliação bancária: regras automáticas baseadas em HANA procedures",
+        "SAP HANA Live: views de análise de estoque em tempo real atualizados"
+      ]
+    }
+  ]
+}
